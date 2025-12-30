@@ -1,0 +1,51 @@
+Block Elements
+Always start on a new line.
+
+Take up the full width available (stretch across the page).
+
+Can contain other block or inline elements.
+
+Common examples:
+
+<div>
+
+<p>
+
+<h1> to <h6>
+
+<ul>, <ol>, <li>
+
+<section>, <article>
+
+✅ Example:
+
+html
+Copy code
+<p>This is a paragraph.</p>
+<div>This is a div.</div>
+
+🔸 Inline Elements
+Do not start on a new line.
+
+Only take up as much width as necessary.
+
+Can contain text or other inline elements, but not block elements.
+
+Common examples:
+
+<span>
+
+<a>
+
+<strong>, <em>
+
+<img>
+
+<input>
+
+✅ Example:
+
+html
+Copy code
+<span>This is inline.</span>
+<a href="#">Link</a>

@@ -1,0 +1,17 @@
+/* it indicate the class */
+.red 
+{
+    color: aquamarine;
+}
+ /* it indicate the id */
+
+#firstdiv
+{
+    background-color: brown;
+}
+
+#seconddiv
+{
+    color: rgb(56, 8, 25);
+    background-color: aqua;
+}

@@ -1,0 +1,1 @@
+alert("welcome to segma web developement cource")
